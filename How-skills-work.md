@@ -1,6 +1,4 @@
 
-# How skills work
-
 &nbsp;All skills in the game inherits from _UnitSkill_ class in "include/engine/unitskill.h".
 It's an abstract class with a virtual pure method named _action_, this method must be implemented
 and it will determine what the skill does.
